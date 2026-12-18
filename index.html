@@ -76,13 +76,47 @@
     @media(max-width:700px){.container{width:min(100% - 30px,var(--max))}.topline .container{justify-content:center}.topline span:first-child{display:none}.nav{min-height:68px}.brand-mark{width:40px;height:40px}.brand-name{font-size:.86rem}.nav-cta{display:none}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:68px;right:0;left:0;background:#111c2d;padding:15px 20px 20px;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid #334155}.nav-links.open{display:flex}.nav-links a{padding:12px 0;border-bottom:1px solid #263449;font-size:.9rem}.hero-photo{inset:0;opacity:.55}.hero:before{background:linear-gradient(0deg,rgba(15,23,42,.98),rgba(15,23,42,.73) 65%,rgba(15,23,42,.52))}.hero:after{background:linear-gradient(0deg,rgba(15,23,42,.8),transparent 65%)}.hero-inner{display:block;min-height:650px;padding-block:70px 45px}.hero-copy{max-width:100%}.hero h1{font-size:clamp(2.55rem,12vw,4rem)}.hero-lead{font-size:.95rem}.hero-actions{display:grid;grid-template-columns:1fr 1fr}.btn{padding:12px 10px;font-size:.8rem;min-height:54px}.hero-proof{gap:10px;flex-wrap:wrap;margin-top:30px}.proof-sep{display:none}.hero-side{margin:38px 0 0;width:fit-content;padding:13px 17px;box-shadow:6px 6px 0 rgba(255,255,255,.1)}.hero-side strong{font-size:.95rem}.hero-side span{font-size:.7rem}.ticker .container{justify-content:center;flex-wrap:wrap;font-size:.76rem}.ticker span:nth-child(2){display:none}.services,.fleet,.trust,.contact{padding:72px 0}.section-head{display:block;margin-bottom:25px}.section-head p{margin-top:12px}.section-head h2{font-size:2.25rem}.services-grid{grid-template-columns:1fr 1fr}.service{padding:20px 14px;min-height:210px;border-top:1px solid var(--line)}.service:nth-child(odd){border-left:1px solid var(--line)}.service:nth-child(even){border-left:0}.service:nth-child(3){border-left:1px solid var(--line)}.service:nth-child(4){border-top:1px solid var(--line)}.service:last-child{grid-column:1/-1;border-left:0;min-height:175px}.service h3{font-size:.9rem}.service p{font-size:.74rem}.fleet-grid{grid-template-columns:1fr;gap:15px}.machine,.machine:first-child{min-height:390px}.machine-content{padding:21px}.machine h3{font-size:1.45rem}.trust-layout{grid-template-columns:1fr;gap:32px}.trust-list{gap:20px 15px}.trust-item b{font-size:.88rem}.trust-item p{font-size:.73rem}.coverage-strip{align-items:flex-start;flex-direction:column;margin-top:35px}.contact-grid{grid-template-columns:1fr;gap:35px}.contact-panel{padding:17px}.people{gap:8px}.person{padding:11px}.person b{font-size:.82rem}.number{font-size:.82rem}.mini-action{font-size:.68rem}.quote{padding:19px;margin-top:15px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-row{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}.copyright{flex-direction:column}.mobile-bar{display:grid;position:fixed;z-index:30;bottom:0;right:0;left:0;grid-template-columns:1fr 1.2fr;background:#0b1423;padding:9px 12px calc(9px + env(safe-area-inset-bottom));gap:9px;border-top:1px solid #344155}.mobile-bar a,.mobile-bar button{min-height:48px;display:flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:7px;font-weight:900;font-size:.82rem}.mobile-call{background:#243349;color:white}.mobile-request{background:var(--amber);color:var(--ink)}footer{padding-bottom:115px}}
     @media(max-width:370px){.hero-actions{grid-template-columns:1fr}.people{grid-template-columns:1fr}.person{display:grid;grid-template-columns:1fr auto;align-items:center}.person-actions{grid-column:1/-1}.services-grid{grid-template-columns:1fr}.service,.service:nth-child(3),.service:nth-child(odd),.service:nth-child(even){border-left:0}.service:last-child{grid-column:auto}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+  
+/* Corrected company identity and equipment storytelling */
+.brand-name{font-size:1.2rem!important}.brand-name small{font-size:.62rem!important}
+.hero .hero-company-name{font-size:clamp(2.55rem,4.1vw,4.15rem);line-height:1.35;letter-spacing:-.045em;max-width:700px;margin:0 0 12px;font-weight:900}
+.hero .hero-subtitle{font-size:clamp(1.25rem,2vw,1.75rem);font-weight:800;color:#dbe3ed;margin:0 0 14px}
+.hero .hero-subtitle em{font-style:normal;color:var(--amber)}
+.hero .hero-lead{max-width:560px}
+.archive-intro p{line-height:2}
+.work-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;align-items:stretch}
+.work-card{grid-column:span 4;background:#f7f8fa;border:1px solid #e4e8ed;min-width:0;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.work-card:hover{transform:translateY(-4px);border-color:#c9a15a}
+.work-card.work-feature{grid-column:span 6}
+.work-image{position:relative;display:block;overflow:hidden;aspect-ratio:16/10;background:#dce2e8}
+.work-feature .work-image{aspect-ratio:16/9}
+.work-image img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s}
+.work-card:hover .work-image img{transform:scale(1.035)}
+.work-zoom{position:absolute;left:13px;top:13px;width:36px;height:36px;display:grid;place-items:center;background:rgba(15,23,42,.82);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.work-copy{padding:17px 18px 20px;flex:1}
+.work-category{display:inline-block;color:#9b6509;font-size:.7rem;font-weight:900;margin-bottom:5px}
+.work-copy h3{font-size:1.08rem;line-height:1.55;margin:0 0 7px;font-weight:900;color:#111c2d}
+.work-copy p{font-size:.79rem;line-height:1.9;color:#667386;margin:0}
+@media(max-width:900px){.hero .hero-company-name{font-size:clamp(2.25rem,5vw,3.2rem)}.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.work-card,.work-card.work-feature{grid-column:span 1}.work-feature .work-image,.work-image{aspect-ratio:4/3}}
+@media(max-width:700px){
+.brand-name{font-size:.95rem!important}.brand-name small{font-size:.56rem!important}
+.hero-inner{display:block;min-height:700px;padding-block:54px 42px}
+.hero .hero-company-name{font-size:clamp(2rem,8.1vw,3.05rem);line-height:1.48;letter-spacing:-.035em;margin-bottom:12px}
+.hero .hero-subtitle{font-size:1.2rem}
+.work-grid{gap:11px}.work-copy{padding:13px 12px 15px}
+.work-copy h3{font-size:.92rem}.work-copy p{font-size:.72rem;line-height:1.8}
+.work-category{font-size:.64rem}.work-image,.work-feature .work-image{aspect-ratio:4/3}
+.archive-intro h2{font-size:2rem}
+}
+@media(max-width:390px){.work-grid{grid-template-columns:1fr}.work-card,.work-card.work-feature{grid-column:1}.hero .hero-company-name{font-size:2rem}}
+
   </style>
 </head>
 <body>
   <div class="topline"><div class="container"><span><i class="fa-solid fa-location-dot"></i> حلب — الكلاسة والشيخ نجار</span><span><b>جاهزون للعمل</b> في جميع المحافظات السورية <i class="fa-solid fa-arrow-left-long"></i></span></div></div>
   <header>
     <div class="container nav">
-      <a class="brand" href="#home" aria-label="رافعات صهريج - الرئيسية"><span class="brand-mark"><i class="fa-solid fa-truck-monster"></i></span><span class="brand-name">رافعات صهريج<small>SAHREEG HEAVY CRANES</small></span></a>
+      <a class="brand" href="#home" aria-label="رافعات صهريج - الرئيسية"><span class="brand-mark"><i class="fa-solid fa-truck-monster"></i></span><span class="brand-name">صهريج<small>SAHREEG HEAVY CRANES</small></span></a>
       <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
         <a href="#services">خدماتنا</a><a href="#fleet">أسطولنا</a><a href="#gallery">صور المعدات</a><a href="#about">لماذا صهريج؟</a><a href="#contact">تواصل معنا</a>
       </nav>
@@ -97,8 +131,9 @@
       <div class="container hero-inner">
         <div class="hero-copy">
           <div class="hero-kicker"><i class="fa-solid fa-helmet-safety"></i> خبرة عائلية في الرفع والنقل الثقيل</div>
-          <h1>نرفع الأحمال<br>الصعبة. <em>بثقة.</em></h1>
-          <p class="hero-lead">رافعات المرحوم الحاج محمد زهير صهريج وأولاده — جميع أنواع الروافع الثقيلة لخدمة جميع الأعمال، من حلب إلى كل المحافظات السورية.</p>
+          <h1 class="hero-company-name">رافعات المرحوم الحاج<br>محمد زهير صهريج وأولاده</h1>
+          <div class="hero-subtitle">نرفع الأحمال الصعبة <em>بثقة.</em></div>
+          <p class="hero-lead">جميع أنواع الروافع الثقيلة لخدمة جميع الأعمال. من حلب إلى جميع المحافظات السورية.</p>
           <div class="hero-actions">
             <button class="btn btn-primary" type="button" data-open-modal>اطلب رافعة الآن <i class="fa-solid fa-arrow-left"></i></button>
             <a class="btn btn-outline" href="#fleet">تصفح الأسطول <i class="fa-solid fa-arrow-left"></i></a>
@@ -149,18 +184,45 @@
       <div class="container">
         <div class="archive-intro">
           <div><div class="eyebrow">REAL MACHINES / من أرض الواقع</div><h2>معداتنا كما هي في مواقع العمل.</h2></div>
-          <p>مجموعة صور إضافية للمعدات والآليات التي أضيفت إلى موقعنا. اضغط على أي صورة لمشاهدتها بالحجم الكامل.</p>
+          <p>صور فعلية من مواقع الرفع والنقل والمناولة. لكل صورة وصف يوضح طبيعة العمل الظاهر فيها؛ اضغط عليها لمشاهدتها بالحجم الكامل.</p>
         </div>
-        <div class="machine-gallery">
-          <a class="gallery-shot" href="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM.jpeg" target="_blank" rel="noopener" aria-label="عرض صورة معدة من الشركة 1"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM.jpeg" alt="صورة إضافية لمعدة من أسطول رافعات صهريج — 1" loading="lazy"><span class="gallery-caption">من معدات الشركة<small>صورة رقم 01</small></span></a>
-          <a class="gallery-shot" href="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM (1).jpeg" target="_blank" rel="noopener" aria-label="عرض صورة معدة من الشركة 2"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM (1).jpeg" alt="صورة إضافية لمعدة من أسطول رافعات صهريج — 2" loading="lazy"><span class="gallery-caption">من معدات الشركة<small>صورة رقم 02</small></span></a>
-          <a class="gallery-shot" href="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM (2).jpeg" target="_blank" rel="noopener" aria-label="عرض صورة معدة من الشركة 3"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM (2).jpeg" alt="صورة إضافية لمعدة من أسطول رافعات صهريج — 3" loading="lazy"><span class="gallery-caption">من معدات الشركة<small>صورة رقم 03</small></span></a>
-          <a class="gallery-shot" href="assets/WhatsApp Image 2026-12-17 at 2.52.17 PM.jpeg" target="_blank" rel="noopener" aria-label="عرض صورة معدة من الشركة 4"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.17 PM.jpeg" alt="صورة إضافية لمعدة من أسطول رافعات صهريج — 4" loading="lazy"><span class="gallery-caption">من معدات الشركة<small>صورة رقم 04</small></span></a>
-          <a class="gallery-shot" href="assets/WhatsApp Image 2026-12-17 at 2.52.26 PM.jpeg" target="_blank" rel="noopener" aria-label="عرض صورة معدة من الشركة 5"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.26 PM.jpeg" alt="صورة إضافية لمعدة من أسطول رافعات صهريج — 5" loading="lazy"><span class="gallery-caption">من معدات الشركة<small>صورة رقم 05</small></span></a>
-          <a class="gallery-shot" href="assets/WhatsApp Image 2026-12-17 at 2.52.26 PM (1).jpeg" target="_blank" rel="noopener" aria-label="عرض صورة معدة من الشركة 6"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.26 PM (1).jpeg" alt="صورة إضافية لمعدة من أسطول رافعات صهريج — 6" loading="lazy"><span class="gallery-caption">من معدات الشركة<small>صورة رقم 06</small></span></a>
-          <a class="gallery-shot" href="assets/WhatsApp Image 2026-12-17 at 2.58.11 PM.jpeg" target="_blank" rel="noopener" aria-label="عرض صورة معدة من الشركة 7"><img src="assets/WhatsApp Image 2026-12-17 at 2.58.11 PM.jpeg" alt="صورة إضافية لمعدة من أسطول رافعات صهريج — 7" loading="lazy"><span class="gallery-caption">من معدات الشركة<small>صورة رقم 07</small></span></a>
-          <a class="gallery-shot" href="assets/WhatsApp Image 2026-12-17 at 2.59.25 PM.jpeg" target="_blank" rel="noopener" aria-label="عرض صورة معدة من الشركة 8"><img src="assets/WhatsApp Image 2026-12-17 at 2.59.25 PM.jpeg" alt="صورة إضافية لمعدة من أسطول رافعات صهريج — 8" loading="lazy"><span class="gallery-caption">من معدات الشركة<small>صورة رقم 08</small></span></a>
-          <a class="gallery-shot" href="assets/WhatsApp Image 2026-12-17 at 3.00.01 PM.jpeg" target="_blank" rel="noopener" aria-label="عرض صورة معدة من الشركة 9"><img src="assets/WhatsApp Image 2026-12-17 at 3.00.01 PM.jpeg" alt="صورة إضافية لمعدة من أسطول رافعات صهريج — 9" loading="lazy"><span class="gallery-caption">من معدات الشركة<small>صورة رقم 09</small></span></a>
+        <div class="work-grid">
+          <article class="work-card work-feature">
+            <a class="work-image" href="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM.jpeg" target="_blank" rel="noopener" aria-label="تكبير صورة: رفع وتركيب الهياكل المعدنية"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM.jpeg" alt="رفع وتركيب الهياكل المعدنية — صورة من مواقع عمل رافعات صهريج" loading="lazy"><span class="work-zoom"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <div class="work-copy"><span class="work-category">رفع وتركيب</span><h3>رفع وتركيب الهياكل المعدنية</h3><p>مشهد لموقع إنشائي بهياكل معدنية واسعة؛ يعرض أعمال الرفع والمناولة أثناء تجهيز المنشآت.</p></div>
+          </article>
+          <article class="work-card work-feature">
+            <a class="work-image" href="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM (1).jpeg" target="_blank" rel="noopener" aria-label="تكبير صورة: نقل الآليات والمعدات الثقيلة"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM (1).jpeg" alt="نقل الآليات والمعدات الثقيلة — صورة من مواقع عمل رافعات صهريج" loading="lazy"><span class="work-zoom"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <div class="work-copy"><span class="work-category">نقل ثقيل</span><h3>نقل الآليات والمعدات الثقيلة</h3><p>شاحنة نقل مع مقطورة لنقل الآليات والحمولات بين مواقع العمل.</p></div>
+          </article>
+          <article class="work-card ">
+            <a class="work-image" href="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM (2).jpeg" target="_blank" rel="noopener" aria-label="تكبير صورة: مواقع ومشاريع صناعية"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.16 PM (2).jpeg" alt="مواقع ومشاريع صناعية — صورة من مواقع عمل رافعات صهريج" loading="lazy"><span class="work-zoom"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <div class="work-copy"><span class="work-category">مواقع العمل</span><h3>مواقع ومشاريع صناعية</h3><p>صورة لمبنى ومنشأة صناعية من مواقع العمل التي نخدمها في المنطقة.</p></div>
+          </article>
+          <article class="work-card ">
+            <a class="work-image" href="assets/WhatsApp Image 2026-12-17 at 2.52.17 PM.jpeg" target="_blank" rel="noopener" aria-label="تكبير صورة: أعمال الرفع في المواقع الصناعية"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.17 PM.jpeg" alt="أعمال الرفع في المواقع الصناعية — صورة من مواقع عمل رافعات صهريج" loading="lazy"><span class="work-zoom"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <div class="work-copy"><span class="work-category">أعمال ميدانية</span><h3>أعمال الرفع في المواقع الصناعية</h3><p>معدة رفع تعمل ضمن موقع صناعي ليلاً، مع تنسيق المهمة وفق ظروف الموقع.</p></div>
+          </article>
+          <article class="work-card ">
+            <a class="work-image" href="assets/WhatsApp Image 2026-12-17 at 2.52.26 PM.jpeg" target="_blank" rel="noopener" aria-label="تكبير صورة: نقل الحمولات على المقطورات"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.26 PM.jpeg" alt="نقل الحمولات على المقطورات — صورة من مواقع عمل رافعات صهريج" loading="lazy"><span class="work-zoom"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <div class="work-copy"><span class="work-category">مقطورات</span><h3>نقل الحمولات على المقطورات</h3><p>مقطورة مخصصة لنقل الحمولات الطويلة والثقيلة، بعد التحقق من الأبعاد ومسار النقل.</p></div>
+          </article>
+          <article class="work-card ">
+            <a class="work-image" href="assets/WhatsApp Image 2026-12-17 at 2.52.26 PM (1).jpeg" target="_blank" rel="noopener" aria-label="تكبير صورة: رفع المواد في مواقع الإنشاء"><img src="assets/WhatsApp Image 2026-12-17 at 2.52.26 PM (1).jpeg" alt="رفع المواد في مواقع الإنشاء — صورة من مواقع عمل رافعات صهريج" loading="lazy"><span class="work-zoom"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <div class="work-copy"><span class="work-category">رفع إنشائي</span><h3>رفع المواد في مواقع الإنشاء</h3><p>رافعة بذراع ممتد تعمل في موقع مفتوح لمناولة المواد ورفعها إلى موضع التركيب.</p></div>
+          </article>
+          <article class="work-card ">
+            <a class="work-image" href="assets/WhatsApp Image 2026-12-17 at 2.58.11 PM.jpeg" target="_blank" rel="noopener" aria-label="تكبير صورة: رافعة متنقلة بذراع تلسكوبي"><img src="assets/WhatsApp Image 2026-12-17 at 2.58.11 PM.jpeg" alt="رافعة متنقلة بذراع تلسكوبي — صورة من مواقع عمل رافعات صهريج" loading="lazy"><span class="work-zoom"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <div class="work-copy"><span class="work-category">رافعات متنقلة</span><h3>رافعة متنقلة بذراع تلسكوبي</h3><p>رافعة متنقلة بذراع طويل للوصول إلى نقاط الرفع المرتفعة؛ تحدد ملاءمتها حسب الحمولة والموقع.</p></div>
+          </article>
+          <article class="work-card ">
+            <a class="work-image" href="assets/WhatsApp Image 2026-12-17 at 2.59.25 PM.jpeg" target="_blank" rel="noopener" aria-label="تكبير صورة: رافعة شاحنة للأعمال الميدانية"><img src="assets/WhatsApp Image 2026-12-17 at 2.59.25 PM.jpeg" alt="رافعة شاحنة للأعمال الميدانية — صورة من مواقع عمل رافعات صهريج" loading="lazy"><span class="work-zoom"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <div class="work-copy"><span class="work-category">تحميل ومناولة</span><h3>رافعة شاحنة للأعمال الميدانية</h3><p>شاحنة مزودة بمعدة رفع لأعمال المناولة والتحميل ضمن مواقع العمل.</p></div>
+          </article>
+          <article class="work-card ">
+            <a class="work-image" href="assets/WhatsApp Image 2026-12-17 at 3.00.01 PM.jpeg" target="_blank" rel="noopener" aria-label="تكبير صورة: شاحنات النقل الثقيل"><img src="assets/WhatsApp Image 2026-12-17 at 3.00.01 PM.jpeg" alt="شاحنات النقل الثقيل — صورة من مواقع عمل رافعات صهريج" loading="lazy"><span class="work-zoom"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+            <div class="work-copy"><span class="work-category">أسطول النقل</span><h3>شاحنات النقل الثقيل</h3><p>شاحنات مخصصة لخدمات النقل الثقيل ونقل المعدات والحمولات.</p></div>
+          </article>
         </div>
       </div>
     </section>
